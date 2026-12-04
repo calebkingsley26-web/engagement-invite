@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caleb &amp; Evangelin | Engagement Invitation</title>
+<meta name="description" content="Thursday, 7 January 2027, 7:00 PM, Hotel Halez, Sholinganallur, Chennai.">
+<meta property="og:title" content="Caleb &amp; Evangelin are getting engaged">
+<meta property="og:description" content="Thursday, 7 January 2027 · 7:00 PM · Hotel Halez, Chennai">
+<meta name="theme-color" content="#192638">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#192638;--paper:#fcfaf6;--ink:#232c38;--soft:#637082;--rose:#b8945e;--sage:#7e92a6;--line:#e2ddd3;
+--serif:'Fraunces',Georgia,serif;--sans:'Jost',system-ui,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;display:grid;place-items:center;padding:24px 14px;background:radial-gradient(circle at 50% 30%,#273b56,var(--wine) 72%);font-family:var(--sans);font-weight:300;color:var(--ink);line-height:1.5}
+.card{position:relative;overflow:hidden;width:100%;max-width:480px;padding:98px 32px 82px;text-align:center;background:var(--paper);border-radius:28px;box-shadow:0 30px 70px rgba(8,14,24,.5)}
+/* Multi-layered delicate frame */
+.card::before{content:'';position:absolute;inset:12px;border:1px solid rgba(184,148,94,.45);border-radius:20px;pointer-events:none}
+.card::after{content:'';position:absolute;inset:18px;border:1px dashed rgba(184,148,94,.28);border-radius:16px;pointer-events:none}
+/* Botanical corner sprigs */
+.sprig{position:absolute;width:112px;fill:var(--sage);opacity:.66;pointer-events:none}
+.sprig .stem{fill:none;stroke:var(--sage);stroke-width:1.8}
+.sprig .gold-dot{fill:var(--rose);opacity:.75}
+.sprig.a{top:-18px;left:-22px;transform:scaleY(-1)}
+.sprig.b{bottom:-18px;right:-22px;transform:scaleX(-1)}
+.sprig.c{top:-14px;right:-20px;width:92px;opacity:.52;transform:scale(-1)}
+.sprig.d{bottom:-14px;left:-20px;width:92px;opacity:.52}
+/* Filigree corner flourishes */
+.filigree{position:absolute;width:48px;height:48px;stroke:var(--rose);fill:none;stroke-width:1.15;opacity:.72;pointer-events:none}
+.filigree.tl{top:18px;left:18px;transform:scale(-1,1)}
+.filigree.tr{top:18px;right:18px}
+.filigree.bl{bottom:18px;left:18px;transform:rotate(180deg)}
+.filigree.br{bottom:18px;right:18px;transform:scale(1,-1)}
+.card>div{position:relative;animation:rise .9s both}
+.card>div:nth-of-type(2){animation-delay:.15s}
+.card>div:nth-of-type(3){animation-delay:.3s}
+.card>div:nth-of-type(4){animation-delay:.45s}
+.verse{font:italic 300 .95rem/1.55 var(--serif);color:var(--soft);max-width:320px;margin:0 auto}
+.verse cite{display:block;font:400 .66rem/1.6 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--rose);margin-top:5px}
+.ornament{display:flex;align-items:center;justify-content:center;gap:8px;margin:16px auto;width:168px}
+.ornament::before,.ornament::after{content:'';flex:1;height:1px;background:linear-gradient(to right,transparent,var(--rose),transparent);opacity:.65}
+.ornament i{width:4px;height:4px;border-radius:50%;background:var(--rose);opacity:.6}
+.ornament span{width:7px;height:7px;border:1px solid var(--rose);background:rgba(184,148,94,.16);transform:rotate(45deg);opacity:.9}
+.label{font-size:.72rem;font-weight:400;letter-spacing:.3em;text-transform:uppercase;color:var(--soft)}
+.parents{font-size:.9rem;color:var(--soft);margin-top:16px}
+h1{font:italic 400 clamp(1.85rem,6.8vw,2.35rem)/1.25 var(--serif);letter-spacing:.01em;color:var(--wine);margin:22px 0 18px}
+h1 span{display:block}
+h1 .and{font:italic 300 1.25rem/1.4 var(--serif);color:var(--rose);margin:6px 0}
+.copy{font:italic 300 1.08rem/1.6 var(--serif);max-width:330px;margin:16px auto 26px}
+.when{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-block:1px solid var(--line);padding:18px 0}
+.when p{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase}
+.when p.date{letter-spacing:0;text-transform:none;padding:0 18px;border-inline:1px solid var(--line);font:300 3.4rem/1 var(--serif);color:var(--wine)}
+.date small{display:block;font:400 .68rem var(--sans);letter-spacing:.25em;text-transform:uppercase;color:var(--soft);margin-top:4px}
+.venue{font:300 1.6rem var(--serif);color:var(--wine);margin-top:24px}
+.address{font-size:.9rem;color:var(--soft)}
+.dinner{font-size:.9rem;margin-top:12px}
+.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:26px}
+.actions a{padding:12px 22px;border:1px solid var(--wine);border-radius:40px;color:var(--wine);text-decoration:none;font-size:.85rem;font-weight:400;transition:background-color .25s ease,color .25s ease,transform .25s ease}
+.actions a:hover{transform:translateY(-1px)}
+.actions a:first-child{background:var(--wine);color:var(--paper)}
+.actions a:first-child:hover{background:#23354d}
+.actions a:nth-child(2):hover{background:rgba(25,38,56,.06)}
+a:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+#days{font-size:.8rem;color:var(--soft);margin-top:22px;min-height:1.2em}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+/* background animation */
+.bg{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+.bg::before,.bg::after{content:'';position:absolute;width:80vmax;height:80vmax;border-radius:50%;background:radial-gradient(circle,rgba(184,148,94,.26),transparent 65%);animation:drift 14s ease-in-out infinite alternate}
+.bg::before{top:-35vmax;left:-35vmax}
+.bg::after{bottom:-35vmax;right:-35vmax;animation-delay:-7s}
+.bg i{position:absolute;top:-30px;border-radius:100% 0 100% 0;background:#e3cfa8;animation:fall linear infinite}
+.bg b{position:absolute;border-radius:50%;background:#f7edd7;box-shadow:0 0 8px rgba(247,237,215,.75);animation:twinkle ease-in-out infinite alternate}
+.card{z-index:1}
+@keyframes drift{to{transform:translate(12vmax,8vmax) scale(1.15)}}
+@keyframes fall{to{transform:translate(var(--sway),calc(100vh + 60px)) rotate(540deg)}}
+@keyframes twinkle{from{opacity:.15;transform:scale(.8)}to{opacity:.8;transform:scale(1.25)}}
+@media (prefers-reduced-motion:reduce){.card>div,.bg::before,.bg::after,.actions a,.bg b{animation:none;transition:none}.bg i{display:none}}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<main class="card">
+<svg class="filigree tr" viewBox="0 0 48 48" aria-hidden="true">
+  <path d="M8 6H42V40"/>
+  <path d="M16 6C26 6 34 14 34 24C24 24 16 16 16 6Z"/>
+  <path d="M26 10C32 10 38 16 38 22"/>
+  <circle cx="38" cy="10" r="1.6" fill="#b8945e"/>
+</svg>
+<svg class="filigree bl" viewBox="0 0 48 48" aria-hidden="true">
+  <path d="M8 6H42V40"/>
+  <path d="M16 6C26 6 34 14 34 24C24 24 16 16 16 6Z"/>
+  <path d="M26 10C32 10 38 16 38 22"/>
+  <circle cx="38" cy="10" r="1.6" fill="#b8945e"/>
+</svg>
+<svg class="sprig a" viewBox="0 0 200 200" aria-hidden="true"><path class="stem" d="M8 196C28 120 80 50 160 34"/><g><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(28 150) rotate(-160) scale(0.9)"/><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(34 142) rotate(-25) scale(1)"/><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(50 112) rotate(-150) scale(1)"/><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(56 104) rotate(-15) scale(0.95)"/><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(80 76) rotate(-130) scale(0.9)"/><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(88 70) rotate(5) scale(0.85)"/><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(118 48) rotate(-105) scale(0.75)"/><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(126 45) rotate(25) scale(0.7)"/><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(158 34) rotate(-20) scale(0.6)"/></g><circle class="gold-dot" cx="62" cy="92" r="3"/><circle class="gold-dot" cx="106" cy="56" r="2.5"/></svg>
+<svg class="sprig b" viewBox="0 0 200 200" aria-hidden="true"><path class="stem" d="M8 196C28 120 80 50 160 34"/><g><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(28 150) rotate(-160) scale(0.9)"/><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(34 142) rotate(-25) scale(1)"/><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(50 112) rotate(-150) scale(1)"/><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(56 104) rotate(-15) scale(0.95)"/><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(80 76) rotate(-130) scale(0.9)"/><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(88 70) rotate(5) scale(0.85)"/><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(118 48) rotate(-105) scale(0.75)"/><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(126 45) rotate(25) scale(0.7)"/><path d="M0 0C10 -14 28 -14 38 0C28 14 10 14 0 0Z" transform="translate(158 34) rotate(-20) scale(0.6)"/></g><circle class="gold-dot" cx="62" cy="92" r="3"/><circle class="gold-dot" cx="106" cy="56" r="2.5"/></svg>
+<svg class="sprig c" viewBox="0 0 200 200" aria-hidden="true"><path class="stem" d="M12 188C34 128 78 68 154 44"/><g><path d="M0 0C9 -12 24 -12 32 0C24 12 9 12 0 0Z" transform="translate(36 144) rotate(-155) scale(0.85)"/><path d="M0 0C9 -12 24 -12 32 0C24 12 9 12 0 0Z" transform="translate(44 136) rotate(-20) scale(0.9)"/><path d="M0 0C9 -12 24 -12 32 0C24 12 9 12 0 0Z" transform="translate(74 96) rotate(-135) scale(0.8)"/><path d="M0 0C9 -12 24 -12 32 0C24 12 9 12 0 0Z" transform="translate(82 90) rotate(0) scale(0.8)"/></g><circle class="gold-dot" cx="114" cy="64" r="2.5"/></svg>
+<svg class="sprig d" viewBox="0 0 200 200" aria-hidden="true"><path class="stem" d="M12 188C34 128 78 68 154 44"/><g><path d="M0 0C9 -12 24 -12 32 0C24 12 9 12 0 0Z" transform="translate(36 144) rotate(-155) scale(0.85)"/><path d="M0 0C9 -12 24 -12 32 0C24 12 9 12 0 0Z" transform="translate(44 136) rotate(-20) scale(0.9)"/><path d="M0 0C9 -12 24 -12 32 0C24 12 9 12 0 0Z" transform="translate(74 96) rotate(-135) scale(0.8)"/><path d="M0 0C9 -12 24 -12 32 0C24 12 9 12 0 0Z" transform="translate(82 90) rotate(0) scale(0.8)"/></g><circle class="gold-dot" cx="114" cy="64" r="2.5"/></svg>
+  <div>
+    <blockquote class="verse">“Two are better than one, because they have a good return for their labor.”<cite>Ecclesiastes 4:9</cite></blockquote>
+    <div class="ornament" aria-hidden="true"><i></i><span></span><i></i></div>
+    <p class="label">Engagement Ceremony</p>
+    <p class="parents">With the blessings of<br>Mr. Bagavan Doss &amp; Mrs. Deena Inbaselvi<br>and Mr. Johnson Paul &amp; Mrs. Anita</p>
+  </div>
+  <div>
+    <h1><span>Caleb Kingsley</span><span class="and">and</span><span>Evangelin Suganthi</span></h1>
+    <p class="copy">Request the pleasure of your company and blessings as we celebrate our engagement and begin our journey together.</p>
+  </div>
+  <div>
+    <div class="when">
+      <p>Thursday</p>
+      <p class="date">7<small>Jan 2027</small></p>
+      <p>7:00 PM</p>
+    </div>
+    <p class="venue">Hotel Halez</p>
+    <p class="address">Sholinganallur, OMR, Chennai</p>
+    <p class="dinner">Dinner will follow the ceremony</p>
+  </div>
+  <div>
+    <nav class="actions">
+      <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Halez+Sholinganallur+Chennai">View location</a>
+      <a target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Caleb+%26+Evangelin+Engagement&amp;dates=20270107T133000Z/20270107T173000Z&amp;location=Hotel+Halez,+Sholinganallur,+Chennai">Add to calendar</a>
+    </nav>
+    <p id="days"></p>
+  </div>
+</main>
+<script>
+const bg = document.querySelector('.bg');
+
+// falling champagne petals
+for (let n = 0; n < 28; n++) {
+  const petal = document.createElement('i');
+  const size = 8 + Math.random() * 12;
+  const time = 9 + Math.random() * 10;
+  petal.style.cssText = `left:${Math.random() * 100}%;width:${size}px;height:${size}px;opacity:${0.22 + Math.random() * 0.45};` +
+    `animation-duration:${time}s;animation-delay:${-Math.random() * time}s;--sway:${Math.random() * 160 - 80}px`;
+  bg.appendChild(petal);
+}
+
+// gentle ambient sparkles in the background
+for (let s = 0; s < 18; s++) {
+  const dot = document.createElement('b');
+  const size = 2 + Math.random() * 3;
+  const dur = 2.5 + Math.random() * 3;
+  dot.style.cssText = `left:${Math.random() * 100}%;top:${Math.random() * 100}%;width:${size}px;height:${size}px;` +
+    `animation-duration:${dur}s;animation-delay:${-Math.random() * dur}s`;
+  bg.appendChild(dot);
+}
+
+// whole calendar days until the event, counted in India time
+const today = new Date(Date.now() + 19800000).toISOString().slice(0, 10);
+const left = (Date.parse('2027-01-07') - Date.parse(today)) / 86400000;
+document.getElementById('days').textContent =
+  left > 1 ? left + ' days to go' : left === 1 ? 'See you tomorrow' : left === 0 ? 'See you today' : 'Thank you for your blessings';
+</script>
+</body>
+</html>
